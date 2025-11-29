@@ -10,6 +10,9 @@ const outfit = Outfit({
 export const metadata: Metadata = {
   title: "Bharat Solar Planet",
   description: "Power Your Future With Clean, Affordable Solar Energy",
+  icons: {
+    icon: "/logo.jpg",
+  },
 };
 
 export default function RootLayout({
