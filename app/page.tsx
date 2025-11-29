@@ -1,65 +1,122 @@
-import Image from "next/image";
+import { Navbar } from "@/components/layout/Navbar";
+import { Footer } from "@/components/layout/Footer";
+import { Hero } from "@/components/sections/Hero";
+import { Features } from "@/components/sections/Features";
+import { Testimonials } from "@/components/sections/Testimonials";
+import { Button } from "@/components/ui/button";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen flex flex-col">
+      <Navbar />
+
+      <Hero />
+
+      <Features />
+
+      {/* About Teaser */}
+      <section className="py-20 bg-background">
+        <div className="container mx-auto px-4 grid md:grid-cols-2 gap-12 items-center">
+          <div className="relative h-[400px] rounded-2xl overflow-hidden shadow-xl">
+            {/* Placeholder for About Image */}
+            <div className="w-full h-full bg-[url('https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?q=80&w=3174&auto=format&fit=crop')] bg-cover bg-center" />
+          </div>
+          <div className="space-y-6">
+            <h2 className="text-3xl md:text-4xl font-bold">Your Trusted Local Solar Experts</h2>
+            <p className="text-muted-foreground text-lg leading-relaxed">
+              Founded on the belief that clean energy should be accessible and affordable, Bharat Solar Planet has helped hundreds of customers transition to solar. Our team brings years of experience in electrical engineering, renewable energy, and sustainable construction.
+            </p>
+            <ul className="space-y-2">
+              <li className="flex items-center gap-2 font-medium">
+                <div className="w-2 h-2 rounded-full bg-primary" />
+                Integrity – Honest recommendations and transparent pricing.
+              </li>
+              <li className="flex items-center gap-2 font-medium">
+                <div className="w-2 h-2 rounded-full bg-primary" />
+                Quality – Top-tier craftsmanship and industry-leading warranties.
+              </li>
+              <li className="flex items-center gap-2 font-medium">
+                <div className="w-2 h-2 rounded-full bg-primary" />
+                Sustainability – A greener future for our communities.
+              </li>
+            </ul>
+            <Button asChild variant="outline" className="mt-4">
+              <Link href="/about" className="flex items-center gap-2">
+                Learn More About Us <ArrowRight size={16} />
+              </Link>
+            </Button>
+          </div>
+        </div>
+      </section>
+
+      {/* Services Overview */}
+      <section className="py-20 bg-secondary/30">
+        <div className="container mx-auto px-4 text-center mb-12">
+          <h2 className="text-3xl md:text-4xl font-bold mb-4">Comprehensive Solar Solutions</h2>
+          <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
+            Whether for your home or business, we have the right energy solution for you.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+        <div className="container mx-auto px-4 grid md:grid-cols-3 gap-8">
+          {/* Residential */}
+          <div className="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/5]">
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1513694203232-719a280e022f?q=80&w=3269&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-8 text-white">
+              <h3 className="text-2xl font-bold mb-2">Residential Solar</h3>
+              <p className="text-gray-200 mb-4">Power your home with clean, reliable energy and save on bills.</p>
+              <Link href="/residential" className="inline-flex items-center gap-2 hover:text-primary transition-colors font-medium">
+                Explore Residential <ArrowRight size={16} />
+              </Link>
+            </div>
+          </div>
+
+          {/* Commercial */}
+          <div className="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/5]">
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1611365892117-00ac5ef43c90?q=80&w=3270&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-8 text-white">
+              <h3 className="text-2xl font-bold mb-2">Commercial Solar</h3>
+              <p className="text-gray-200 mb-4">Reduce operating costs and boost sustainability for your business.</p>
+              <Link href="/commercial" className="inline-flex items-center gap-2 hover:text-primary transition-colors font-medium">
+                Explore Commercial <ArrowRight size={16} />
+              </Link>
+            </div>
+          </div>
+
+          {/* Battery */}
+          <div className="group relative overflow-hidden rounded-2xl shadow-lg aspect-[4/5]">
+            <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1620714223084-8fcacc6dfd8d?q=80&w=3271&auto=format&fit=crop')] bg-cover bg-center transition-transform duration-500 group-hover:scale-110" />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+            <div className="absolute bottom-0 left-0 p-8 text-white">
+              <h3 className="text-2xl font-bold mb-2">Battery Storage</h3>
+              <p className="text-gray-200 mb-4">Keep your power on during outages with smart energy storage.</p>
+              <Link href="/battery" className="inline-flex items-center gap-2 hover:text-primary transition-colors font-medium">
+                Explore Storage <ArrowRight size={16} />
+              </Link>
+            </div>
+          </div>
         </div>
-      </main>
-    </div>
+      </section>
+
+      <Testimonials />
+
+      {/* Final CTA */}
+      <section className="py-20 bg-primary text-primary-foreground">
+        <div className="container mx-auto px-4 text-center">
+          <h2 className="text-3xl md:text-5xl font-bold mb-6">Start Saving on Day One</h2>
+          <p className="text-xl opacity-90 mb-8 max-w-2xl mx-auto">
+            Request a free, no-obligation solar assessment and discover how much you can save on energy costs.
+          </p>
+          <Button asChild size="lg" variant="secondary" className="text-primary hover:bg-white/90 text-lg px-8 py-6 rounded-full font-bold">
+            <Link href="/contact">Get a Free Quote</Link>
+          </Button>
+        </div>
+      </section>
+
+      <Footer />
+    </main>
   );
 }
