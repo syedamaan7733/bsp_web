@@ -23,7 +23,7 @@ export function LeadForm({ className }: { className?: string }) {
         const monthlyBill = parseFloat(formData.get("bill") as string);
 
         try {
-            const response = await fetch("https://bst-apis.fly.dev/api/v1/leads/website", {
+            const response = await fetch("https://api.bharatsolarplanet.com/api/v1/leads/website", {
                 method: "POST",
                 headers: {
                     "Content-Type": "application/json",
