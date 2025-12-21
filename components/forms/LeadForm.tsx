@@ -35,7 +35,7 @@ export function LeadForm({ className }: { className?: string }) {
                     monthlyBill,
                 }),
             });
-
+            // gri
             if (!response.ok) {
                 throw new Error("Failed to submit lead");
             }
