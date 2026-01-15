@@ -29,7 +29,7 @@ export default function ContactPage() {
                                         <MapPin size={20} />
                                     </div>
                                     <div>
-                                        <h3 className="font-semibold mb-1">Head Office</h3>
+                                        <h3 className="font-semibold mb-1">Branch Office</h3>
                                         <p className="text-muted-foreground">Sandaha Chauraha, Bariyasanpur, Near Mahadev PG College, Varanasi, Uttar Pradesh</p>
                                     </div>
                                 </div>
@@ -39,7 +39,7 @@ export default function ContactPage() {
                                         <MapPin size={20} />
                                     </div>
                                     <div>
-                                        <h3 className="font-semibold mb-1">Branch Office</h3>
+                                        <h3 className="font-semibold mb-1">Head Office</h3>
                                         <p className="text-muted-foreground">Futiya, Chandauli, Varanasi, Uttar Pradesh</p>
                                     </div>
                                 </div>

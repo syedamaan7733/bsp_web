@@ -106,13 +106,13 @@ export function Footer() {
                             <li className="flex items-start gap-3">
                                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                                 <span className="text-muted-foreground">
-                                    Head Office: Sandaha Chauraha, Bariyasanpur, Near Mahadev PG College, Varanasi, UP
+                                    Branch Office: Sandaha Chauraha, Bariyasanpur, Near Mahadev PG College, Varanasi, UP
                                 </span>
                             </li>
                             <li className="flex items-start gap-3">
                                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
                                 <span className="text-muted-foreground">
-                                    Branch: Futiya, Chandauli, Varanasi, UP
+                                    Head Office: Futiya, Chandauli, Varanasi, UP
                                 </span>
                             </li>
                             <li className="flex items-center gap-3">
